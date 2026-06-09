@@ -1,0 +1,6 @@
+{
+  "name": "Zenith Studio",
+  "description": "A cinematic, dark, and moody landing page for Zenith, a global creative studio and network of visual artists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
